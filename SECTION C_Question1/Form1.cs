@@ -43,7 +43,7 @@ namespace SECTION_C_Question1
             lblOutput.Text = "Record Added";
             
             
-
+     
 
         }
 
@@ -64,8 +64,10 @@ namespace SECTION_C_Question1
             //  }
             //}
 
+            ///
+
             //Checking if the record is the same as MobileCode in the textbox (txtCode) and deleting the record from panel1
-           string MobileCode = txtCode.Text;
+            string MobileCode = txtCode.Text;
 
             if (MobileCode == txtCode.Text)
             {
